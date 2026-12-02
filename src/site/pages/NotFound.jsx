@@ -1,0 +1,2 @@
+import {Link} from 'react-router-dom'
+export default function NotFound(){return <section className="sec"><div className="wrap text-center"><p className="text-7xl font-extrabold text-brand">404</p><h1 className="h2 mt-4">Página no encontrada</h1><p className="mx-auto mt-4 max-w-md">La dirección que buscas no existe o fue movida. Puedes volver al inicio o explorar nuestros programas.</p><div className="mt-8 flex flex-wrap justify-center gap-3"><Link to="/" className="btn">Ir al inicio</Link><Link to="/programas" className="btn2">Ver programas</Link></div></div></section>}
